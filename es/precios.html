@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precios de Boxed Legacy</title>
+<meta name="claude:search" content="Spanish-language pricing page for a family photo digitizing service, priced per 100 photos in three packages, with standard, rush and express turnaround. Includes a price calculator and a table of prices for slides, tapes and disks.">
+<meta name="description" content="Precios de escaneo de fotos de Boxed Legacy por cada 100 fotos, más opciones urgente y exprés, diapositivas, cintas VHS, disquetes y más. Recogida gratis en Miami-Dade.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b1834'/%3E%3Cpath d='M7 13h18v12H7z' fill='%23ff6b4a'/%3E%3Cpath d='M5 10h22v4H5z' fill='%23ffb199'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="alternate" hreflang="en" href="https://boxedlegacy.com/pricing.html">
+<link rel="alternate" hreflang="es" href="https://boxedlegacy.com/es/precios.html">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Inicio de Boxed Legacy">
+      <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#3d2449"/><path d="M7 13h18v12H7z" fill="#ff6b4a"/><path d="M5 10h22v4H5z" fill="#ffb199"/><path d="M13 17h6" stroke="#2b1834" stroke-width="2" stroke-linecap="round"/></svg>
+      Boxed Legacy
+    </a>
+    <nav aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="como-funciona.html">Cómo funciona</a>
+      <a href="precios.html" aria-current="page">Precios</a>
+      <a href="regalos.html">Regalos</a>
+      <a href="tienda.html">Tienda</a>
+    </nav>
+    <a class="lang" href="../pricing.html" hreflang="en" lang="en">English</a>
+    <a class="call" href="tel:+13055550142">(305) 555-0142</a>
+  </div>
+</header>
+
+<main>
+<section class="band phero">
+  <div class="wrap">
+    <div>
+      <h1>Precio por cada 100 fotos. Sin sorpresas.</h1>
+      <p>Una caja de zapatos típica tiene de 300 a 500 fotos. Elija un paquete y qué tan rápido lo necesita, y le confirmamos el precio exacto por teléfono antes de empezar.</p>
+      <a class="btn" href="#calc">Calcular mi precio</a>
+    </div>
+    <svg viewBox="0 0 400 280" role="img" aria-label="Una pila de cien fotos con una etiqueta de precio">
+      <ellipse cx="200" cy="262" rx="170" ry="14" fill="#1c0f22"/>
+      <g id="stack"></g>
+      <g transform="translate(250 40) rotate(14)">
+        <path d="M0 20L20 0h96v74H20L0 54z" fill="#ff6b4a"/>
+        <circle cx="18" cy="37" r="6" fill="#2b1834"/>
+        <text x="68" y="34" font-family="Fraunces,serif" font-weight="700" font-size="22" fill="#2b1834" text-anchor="middle">100</text>
+        <text x="68" y="56" font-family="Figtree,sans-serif" font-weight="600" font-size="14" fill="#2b1834" text-anchor="middle">fotos</text>
+      </g>
+      <path d="M268 56c-30 10-50 30-60 70" stroke="#ffc59a" stroke-width="2" fill="none"/>
+    </svg>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Tres paquetes para fotos e impresiones</h2>
+    <p class="muted">Cada paquete incluye recogida y entrega gratis, una memoria USB y la devolución de todos sus originales. Precios de ejemplo.</p>
+    <div class="tiers" id="tiers"></div>
+  </div>
+</section>
+
+<section class="band alt" id="speed">
+  <div class="wrap">
+    <h2>¿Lo necesita rápido? Elija el tiempo de entrega.</h2>
+    <p class="muted">Ideal antes de un cumpleaños, reunión familiar, quinceañera, boda o servicio fúnebre.</p>
+    <div class="speed" id="speeds"></div>
+  </div>
+</section>
+
+<section class="band" id="calc">
+  <div class="wrap">
+    <h2>Calcule su precio</h2>
+    <div class="calc">
+      <div>
+        <div class="row"><label for="c-n">¿Cuántas fotos, más o menos?</label><input id="c-n" type="number" min="1" step="1" value="400" inputmode="numeric"></div>
+        <div class="row"><label for="c-pkg">Paquete</label><select id="c-pkg"></select></div>
+        <div class="row"><label for="c-spd">Tiempo de entrega</label><select id="c-spd"></select></div>
+      </div>
+      <div>
+        <span class="muted">Su estimado</span>
+        <output id="c-out" for="c-n c-pkg c-spd">$236</output>
+        <p class="muted" id="c-note" style="margin-top:10px"></p>
+        <a class="btn" href="index.html#contact">Reservar esta recogida</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Diapositivas, cintas, disquetes y más</h2>
+    <div class="scroll" style="margin-top:24px">
+      <table>
+        <thead><tr><th>Lo que tiene</th><th>Detalles</th><th>Precio</th></tr></thead>
+        <tbody id="media"></tbody>
+      </table>
+    </div>
+    <p class="note">Precios de ejemplo. Las opciones urgente y exprés aplican a todos los formatos. El precio final se confirma con usted antes de empezar.</p>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap">
+    <h2>¿No sabe cuántas tiene?</h2>
+    <p>Es normal. Descríbalo como quiera, "dos cajas de zapatos y un álbum", y le damos un precio.</p>
+    <a class="btn" href="index.html#contact">Pedir mi cotización gratis</a>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:36px">
+  <div class="wrap">
+    <a class="logo" href="index.html">Boxed Legacy</a>
+    <nav style="display:flex;flex-wrap:wrap;gap:18px"><a href="como-funciona.html">Cómo funciona</a><a href="precios.html">Precios</a><a href="regalos.html">Regalos</a><a href="tienda.html">Tienda</a><a href="index.html#contact">Reservar recogida</a></nav>
+    <span>© <span id="yr">2026</span> Boxed Legacy · Miami, Florida</span>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const pkgs=[
+ {id:'ess',name:'Esencial',rate:39,blurb:'Cada foto a salvo, de forma sencilla.',f:['Escaneo a 600 dpi, ideal para pantallas y compartir','Ajuste automático de color y brillo','Archivos en una memoria USB']},
+ {id:'fam',name:'Favorito Familiar',rate:59,pick:true,blurb:'Nuestro paquete más popular.',f:['Escaneo a 1200 dpi, con nitidez para reimprimir y ampliar','Ajuste de color más limpieza de polvo y rayones','Ordenado en carpetas por año y evento','Enlace privado para compartir con toda la familia']},
+ {id:'heir',name:'Herencia',rate:89,blurb:'Para las fotos que más importan.',f:['Todo lo del Favorito Familiar','Restauración a mano de hasta 10 fotos dañadas por cada 100','Nombres y fechas en cada archivo según sus notas','Memoria USB adicional para un familiar']}
+];
+const speeds=[
+ {id:'std',name:'Estándar',time:'2 a 3 semanas',days:21,add:0,label:'Incluido'},
+ {id:'rush',name:'Urgente',time:'7 días',days:7,add:.35,label:'+35%'},
+ {id:'exp',name:'Exprés',time:'72 horas',days:3,add:.75,label:'+75%'}
+];
+const media=[
+ ['Diapositivas y negativos','Diapositivas de 35mm, tiras de negativos, carruseles','$69 por 100'],
+ ['Cintas VHS y de videocámara','VHS, VHS-C, Hi8, MiniDV, Betamax, hasta 2 horas','$25 por cinta'],
+ ['Rollos de película','Películas caseras de 8mm y Super 8','$0.25 por pie'],
+ ['Casetes y cintas de audio','Voces, música, mensajes de voz antiguos','$15 por cinta'],
+ ['Disquetes','3½" y 5¼", archivos recuperados y convertidos','$15 por disquete'],
+ ['CDs y DVDs','Photo CDs, DVDs de videos caseros','$12 por disco'],
+ ['Fotos grandes y documentos','Más de 8×10, certificados, cartas','$2 cada uno'],
+ ['Memorias USB adicionales','Copias para cada familiar','$19 cada una']
+];
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+
+$('tiers').innerHTML=pkgs.map(p=>`<div class="tier${p.pick?' pick':''}">${p.pick?'<span class="tag">Más popular</span>':''}<h3>${p.name}</h3><span class="muted">${p.blurb}</span><div class="amt">$${p.rate}</div><span class="muted">por 100 fotos</span><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${p.pick?'':' ghost'}" href="#calc" data-pkg="${p.id}">Calcular con ${p.name}</a></div>`).join('');
+$('speeds').innerHTML=speeds.map(s=>`<div><span><b>${s.name}</b><br><span class="muted">${s.time}</span></span><span class="bar"><i style="width:${Math.round(s.days/21*100)}%"></i></span><b>${s.label}</b></div>`).join('');
+$('media').innerHTML=media.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+$('c-pkg').innerHTML=pkgs.map(p=>`<option value="${p.id}"${p.pick?' selected':''}>${p.name} ($${p.rate} por 100)</option>`).join('');
+$('c-spd').innerHTML=speeds.map(s=>`<option value="${s.id}">${s.name}, ${s.time} (${s.label.toLowerCase()})</option>`).join('');
+
+const stack=[];for(let i=0;i<9;i++){const y=230-i*16,r=(i%3-1)*3;stack.push(`<g transform="translate(70 ${y}) rotate(${r} 110 0)"><rect width="220" height="22" rx="2" fill="${i%2?'#f6efe6':'#fff'}"/><rect x="6" y="4" width="208" height="14" fill="${['#ff8a5c','#2ab3b1','#8a6b8f','#e6b98e'][i%4]}"/></g>`)}
+$('stack').innerHTML=stack.join('');
+
+function calc(){
+  const n=Math.max(0,parseInt($('c-n').value,10)||0);
+  const p=pkgs.find(x=>x.id===$('c-pkg').value),s=speeds.find(x=>x.id===$('c-spd').value);
+  const base=n/100*p.rate,total=base*(1+s.add);
+  $('c-out').textContent=money(total);
+  $('c-note').textContent=`${n.toLocaleString('es-US')} fotos, ${p.name}, de vuelta en ${s.time}. Incluye recogida, entrega y memoria USB. Las fracciones de cien se cobran proporcionalmente.`;
+}
+for(const id of['c-n','c-pkg','c-spd'])$(id).addEventListener('input',calc);
+document.querySelectorAll('[data-pkg]').forEach(a=>a.addEventListener('click',()=>{$('c-pkg').value=a.dataset.pkg;calc()}));
+calc();
+$('yr').textContent=new Date().getFullYear();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

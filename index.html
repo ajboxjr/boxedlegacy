@@ -19,6 +19,8 @@
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"Boxed Legacy","url":"https://boxedlegacy.com","description":"Photo, slide, video tape and floppy disk digitizing with local pickup.","areaServed":"Miami-Dade County, FL","address":{"@type":"PostalAddress","addressLocality":"Miami","addressRegion":"FL","addressCountry":"US"},"telephone":"+1-305-555-0142","email":"hello@boxedlegacy.com","knowsLanguage":["en","es"]}
 </script>
 <link rel="stylesheet" href="styles.css">
+<link rel="alternate" hreflang="en" href="https://boxedlegacy.com/index.html">
+<link rel="alternate" hreflang="es" href="https://boxedlegacy.com/es/index.html">
 </head>
 <body>
 
@@ -35,6 +37,7 @@
       <a href="gifts.html">Gifts</a>
       <a href="shop.html">Shop</a>
     </nav>
+    <a class="lang" href="es/index.html" hreflang="es" lang="es">Español</a>
     <a class="call" href="tel:+13055550142">(305) 555-0142</a>
   </div>
 </header>
@@ -194,7 +197,7 @@
       </ul>
       <a class="btn" href="#contact">Protect them before the season</a>
     </div>
-    <svg viewBox="0 0 420 300" role="img" aria-label="One shoebox becoming three safe copies: a thumb drive, the cloud and family phones">
+    <svg viewBox="0 0 460 300" role="img" aria-label="One shoebox becoming three safe copies: a thumb drive, the cloud and family phones">
       <rect x="20" y="110" width="110" height="80" rx="6" fill="#ff6b4a"/><rect x="12" y="98" width="126" height="18" rx="4" fill="#ff8a6d"/>
       <text x="75" y="216" font-family="Figtree,sans-serif" font-size="15" fill="#f1dde6" text-anchor="middle">1 shoebox</text>
       <path d="M150 150h60" stroke="#ffc59a" stroke-width="3" stroke-dasharray="6 6"/>
@@ -236,7 +239,7 @@
   <div class="wrap">
     <h2>¿Habla español?</h2>
     <p>Le atendemos en español de principio a fin. Recogemos sus fotos en su casa y se las devolvemos con todo digitalizado.</p>
-    <a class="btn" href="#contact" style="background:#06302f;color:#fff">Llámenos o escríbanos</a>
+    <a class="btn" href="es/index.html" hreflang="es" style="background:#06302f;color:#fff">Ver el sitio en español</a>
   </div>
 </section>
 
@@ -261,7 +264,7 @@
         <li><b>Service area</b>All of Miami-Dade County</li>
       </ul>
     </div>
-    <form id="book" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+    <form id="book" data-order data-subject="Pickup request"  novalidate>
       <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
       <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
       <div><label for="f-email">Email (optional)</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
@@ -274,7 +277,7 @@
       <div><label for="f-when">Best time to call</label><select id="f-when" name="call_time"><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Anytime</option></select></div>
       <div class="full"><label for="f-msg">Anything else? (how much, special items)</label><textarea id="f-msg" name="message" placeholder="About two shoeboxes of photos and a few VHS tapes from the 90s"></textarea></div>
       <div class="full"><button class="btn" type="submit" style="width:100%">Request my free pickup</button></div>
-      <p id="thanks" role="status">Thank you! We'll call you within one business day to set up your pickup.</p>
+      <p class="thanks" role="status">Thank you! We'll call you within one business day to set up your pickup.</p>
     </form>
   </div>
 </section>
@@ -328,21 +331,9 @@ document.getElementById('kinds').innerHTML=kinds.map((k,i)=>`<label><input type=
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 
-const form=document.getElementById('book'),thanks=document.getElementById('thanks');
-form.addEventListener('submit',async e=>{
-  e.preventDefault();
-  const name=form.elements.name,phone=form.elements.phone;
-  for(const f of [name,phone]){if(!f.value.trim()){f.focus();f.setCustomValidity('Please fill this in');f.reportValidity();f.setCustomValidity('');return}}
-  const ready=!form.action.includes('YOUR_FORM_ID');
-  if(ready){
-    try{await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})}catch(err){}
-  }
-  thanks.style.display='block';
-  form.reset();
-  thanks.scrollIntoView({block:'nearest'});
-});
 }
 </script>
+<script src="site.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
