@@ -5,8 +5,8 @@ const FORM_ENDPOINT = 'https://formspree.io/f/mzeeaklb';
 {
   const es = document.documentElement.lang === 'es';
   const msg = es
-    ? { sending: 'Enviando…', fail: 'No se pudo enviar. Inténtelo de nuevo o llámenos al (305) 555-0142.', fill: 'Por favor complete este campo' }
-    : { sending: 'Sending…', fail: "That didn't go through. Please try again or call us at (305) 555-0142.", fill: 'Please fill this in' };
+    ? { sending: 'Enviando…', fail: 'No se pudo enviar. Inténtelo de nuevo o llámenos al (678) 660-8715.', fill: 'Por favor complete este campo' }
+    : { sending: 'Sending…', fail: "That didn't go through. Please try again or call us at (678) 660-8715.", fill: 'Please fill this in' };
 
   for (const form of document.querySelectorAll('form[data-order]')) {
     const status = form.querySelector('.thanks');
