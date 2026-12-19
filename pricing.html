@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boxed Legacy pricing</title>
+<meta name="claude:search" content="Pricing page for a family photo digitizing service, priced per 100 photos in three packages, with standard, rush and express turnaround options. Includes a price calculator where you enter the number of photos and see the total, and a table of prices for slides, tapes and disks. Plum and coral design.">
+<meta name="description" content="Boxed Legacy photo scanning prices per 100 photos, plus rush and express turnaround, slides, VHS tapes, floppy disks and more. Free pickup in Miami-Dade.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b1834'/%3E%3Cpath d='M7 13h18v12H7z' fill='%23ff6b4a'/%3E%3Cpath d='M5 10h22v4H5z' fill='%23ffb199'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Boxed Legacy home">
+      <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#3d2449"/><path d="M7 13h18v12H7z" fill="#ff6b4a"/><path d="M5 10h22v4H5z" fill="#ffb199"/><path d="M13 17h6" stroke="#2b1834" stroke-width="2" stroke-linecap="round"/></svg>
+      Boxed Legacy
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html">How pickup works</a>
+      <a href="pricing.html" aria-current="page">Pricing</a>
+      <a href="gifts.html">Gifts</a>
+      <a href="shop.html">Shop</a>
+    </nav>
+    <a class="call" href="tel:+13055550142">(305) 555-0142</a>
+  </div>
+</header>
+
+<main>
+<section class="band phero">
+  <div class="wrap">
+    <div>
+      <h1>Priced per 100 photos. No surprises.</h1>
+      <p>A typical shoebox holds 300 to 500 photos. Pick a package, choose how fast you need it, and we'll confirm the exact price on the phone before anything happens.</p>
+      <a class="btn" href="#calc">Estimate my price</a>
+    </div>
+    <svg viewBox="0 0 400 280" role="img" aria-label="A stack of one hundred photos with a price tag">
+      <ellipse cx="200" cy="262" rx="170" ry="14" fill="#1c0f22"/>
+      <g id="stack"></g>
+      <g transform="translate(250 40) rotate(14)">
+        <path d="M0 20L20 0h96v74H20L0 54z" fill="#ff6b4a"/>
+        <circle cx="18" cy="37" r="6" fill="#2b1834"/>
+        <text x="68" y="34" font-family="Fraunces,serif" font-weight="700" font-size="22" fill="#2b1834" text-anchor="middle">100</text>
+        <text x="68" y="56" font-family="Figtree,sans-serif" font-weight="600" font-size="14" fill="#2b1834" text-anchor="middle">photos</text>
+      </g>
+      <path d="M268 56c-30 10-50 30-60 70" stroke="#ffc59a" stroke-width="2" fill="none"/>
+    </svg>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Three packages for photos and prints</h2>
+    <p class="muted">Every package includes free pickup and return, a thumb drive, and all your originals back. Example prices.</p>
+    <div class="tiers" id="tiers"></div>
+  </div>
+</section>
+
+<section class="band alt" id="speed">
+  <div class="wrap">
+    <h2>Need it fast? Choose your timing.</h2>
+    <p class="muted">Perfect before a birthday, reunion, quinceañera, wedding or memorial service.</p>
+    <div class="speed" id="speeds"></div>
+  </div>
+</section>
+
+<section class="band" id="calc">
+  <div class="wrap">
+    <h2>Estimate your price</h2>
+    <div class="calc">
+      <div>
+        <div class="row"><label for="c-n">About how many photos?</label><input id="c-n" type="number" min="1" step="1" value="400" inputmode="numeric"></div>
+        <div class="row"><label for="c-pkg">Package</label><select id="c-pkg"></select></div>
+        <div class="row"><label for="c-spd">Timing</label><select id="c-spd"></select></div>
+      </div>
+      <div>
+        <span class="muted">Your estimate</span>
+        <output id="c-out" for="c-n c-pkg c-spd">$236</output>
+        <p class="muted" id="c-note" style="margin-top:10px"></p>
+        <a class="btn" href="index.html#contact">Book this pickup</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Slides, tapes, disks and more</h2>
+    <div class="scroll" style="margin-top:24px">
+      <table>
+        <thead><tr><th>What you have</th><th>Details</th><th>Price</th></tr></thead>
+        <tbody id="media"></tbody>
+      </table>
+    </div>
+    <p class="note">Example prices. Rush and express timing applies to all media. Final pricing is confirmed with you before any work begins.</p>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap">
+    <h2>Not sure how many you have?</h2>
+    <p>That's normal. Describe it any way you like, "two shoeboxes and an album", and we'll give you a price.</p>
+    <a class="btn" href="index.html#contact">Get my free quote</a>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:36px">
+  <div class="wrap">
+    <a class="logo" href="index.html">Boxed Legacy</a>
+    <nav style="display:flex;flex-wrap:wrap;gap:18px"><a href="how-it-works.html">How pickup works</a><a href="pricing.html">Pricing</a><a href="gifts.html">Gifts</a><a href="shop.html">Shop</a><a href="index.html#contact">Book a pickup</a></nav>
+    <span>© <span id="yr">2026</span> Boxed Legacy · Miami, Florida</span>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const pkgs=[
+ {id:'ess',name:'Essentials',rate:39,blurb:'Every photo saved, simply.',f:['600 dpi scans, great for screens and sharing','Automatic color and brightness fix','Files on a thumb drive']},
+ {id:'fam',name:'Family Favorite',rate:59,pick:true,blurb:'Our most popular package.',f:['1200 dpi scans, sharp enough to reprint and enlarge','Color fix plus dust and scratch cleanup','Sorted into folders by year and event','Private sharing link for the whole family']},
+ {id:'heir',name:'Heirloom',rate:89,blurb:'For the photos that matter most.',f:['Everything in Family Favorite','Hand restoration of up to 10 damaged photos per 100','Names and dates added to each file from your notes','Extra thumb drive for a family member']}
+];
+const speeds=[
+ {id:'std',name:'Standard',time:'2 to 3 weeks',days:21,add:0,label:'Included'},
+ {id:'rush',name:'Rush',time:'7 days',days:7,add:.35,label:'+35%'},
+ {id:'exp',name:'Express',time:'72 hours',days:3,add:.75,label:'+75%'}
+];
+const media=[
+ ['Slides and negatives','35mm slides, film strips, carousels','$69 per 100'],
+ ['VHS and camcorder tapes','VHS, VHS-C, Hi8, MiniDV, Betamax, up to 2 hours','$25 per tape'],
+ ['Film reels','8mm and Super 8 home movies','$0.25 per foot'],
+ ['Audio cassettes and reels','Voices, music, old voicemails','$15 per tape'],
+ ['Floppy disks','3½" and 5¼", files recovered and converted','$15 per disk'],
+ ['CDs and DVDs','Photo CDs, home-movie DVDs','$12 per disc'],
+ ['Large prints and documents','Over 8×10, certificates, letters','$2 each'],
+ ['Extra thumb drives','Copies for each family member','$19 each']
+];
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+
+$('tiers').innerHTML=pkgs.map(p=>`<div class="tier${p.pick?' pick':''}">${p.pick?'<span class="tag">Most popular</span>':''}<h3>${p.name}</h3><span class="muted">${p.blurb}</span><div class="amt">$${p.rate}</div><span class="muted">per 100 photos</span><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${p.pick?'':' ghost'}" href="#calc" data-pkg="${p.id}">Estimate with ${p.name}</a></div>`).join('');
+$('speeds').innerHTML=speeds.map(s=>`<div><span><b>${s.name}</b><br><span class="muted">${s.time}</span></span><span class="bar"><i style="width:${Math.round(s.days/21*100)}%"></i></span><b>${s.label}</b></div>`).join('');
+$('media').innerHTML=media.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+$('c-pkg').innerHTML=pkgs.map(p=>`<option value="${p.id}"${p.pick?' selected':''}>${p.name} ($${p.rate} per 100)</option>`).join('');
+$('c-spd').innerHTML=speeds.map(s=>`<option value="${s.id}">${s.name}, ${s.time} (${s.label.toLowerCase()})</option>`).join('');
+
+const stack=[];for(let i=0;i<9;i++){const y=230-i*16,r=(i%3-1)*3;stack.push(`<g transform="translate(70 ${y}) rotate(${r} 110 0)"><rect width="220" height="22" rx="2" fill="${i%2?'#f6efe6':'#fff'}"/><rect x="6" y="4" width="208" height="14" fill="${['#ff8a5c','#2ab3b1','#8a6b8f','#e6b98e'][i%4]}"/></g>`)}
+$('stack').innerHTML=stack.join('');
+
+function calc(){
+  const n=Math.max(0,parseInt($('c-n').value,10)||0);
+  const p=pkgs.find(x=>x.id===$('c-pkg').value),s=speeds.find(x=>x.id===$('c-spd').value);
+  const base=n/100*p.rate,total=base*(1+s.add);
+  $('c-out').textContent=money(total);
+  $('c-note').textContent=`${n.toLocaleString('en-US')} photos, ${p.name}, back in ${s.time}. Pickup, return and thumb drive included. Partial hundreds are prorated.`;
+}
+for(const id of['c-n','c-pkg','c-spd'])$(id).addEventListener('input',calc);
+document.querySelectorAll('[data-pkg]').forEach(a=>a.addEventListener('click',()=>{$('c-pkg').value=a.dataset.pkg;calc()}));
+calc();
+$('yr').textContent=new Date().getFullYear();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

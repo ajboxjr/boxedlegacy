@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boxed Legacy shop</title>
+<meta name="claude:search" content="Shop page for a family photo digitizing service selling backup thumb drives, portable SSD drives, preloaded digital photo frames, photo books, cloud backup and archival storage boxes. Each product has an illustration, price and an add button that fills in an order request form with a running total. Plum and coral design.">
+<meta name="description" content="Backup drives, digital photo frames, photo books, cloud backup and archival boxes from Boxed Legacy in Miami. Keep your family's digitized photos safe in more than one place.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b1834'/%3E%3Cpath d='M7 13h18v12H7z' fill='%23ff6b4a'/%3E%3Cpath d='M5 10h22v4H5z' fill='%23ffb199'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Boxed Legacy home">
+      <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#3d2449"/><path d="M7 13h18v12H7z" fill="#ff6b4a"/><path d="M5 10h22v4H5z" fill="#ffb199"/><path d="M13 17h6" stroke="#2b1834" stroke-width="2" stroke-linecap="round"/></svg>
+      Boxed Legacy
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html">How pickup works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="gifts.html">Gifts</a>
+      <a href="shop.html" aria-current="page">Shop</a>
+    </nav>
+    <a class="call" href="tel:+13055550142">(305) 555-0142</a>
+  </div>
+</header>
+
+<main>
+<section class="band phero">
+  <div class="wrap">
+    <div>
+      <h1>Keep your memories in more than one place.</h1>
+      <p>One copy can be lost. Three copies last a lifetime. Backup drives, frames, photo books and more, all loaded with your photos and delivered to your door.</p>
+      <a class="btn" href="#products">Browse the shop</a>
+    </div>
+    <svg viewBox="0 0 420 290" role="img" aria-label="A digital photo frame showing a family photo, with a backup drive and thumb drives beside it">
+      <ellipse cx="210" cy="272" rx="190" ry="12" fill="#1c0f22"/>
+      <path d="M150 270l20-40h20l-14 40z" fill="#3d2449"/>
+      <rect x="60" y="40" width="240" height="190" rx="12" fill="#1c1420"/>
+      <rect x="74" y="54" width="212" height="162" rx="4" fill="#e6b98e"/>
+      <rect x="74" y="54" width="212" height="90" fill="#ff8a5c"/>
+      <circle cx="240" cy="92" r="20" fill="#fff1c9"/>
+      <rect x="74" y="160" width="212" height="56" fill="#2ab3b1"/>
+      <circle cx="140" cy="128" r="14" fill="#7a4a34"/><path d="M120 216c0-36 8-56 20-56s20 20 20 56z" fill="#b33f4b"/>
+      <circle cx="184" cy="134" r="12" fill="#5a3426"/><path d="M168 216c0-30 6-46 16-46s16 16 16 46z" fill="#2f5d7c"/>
+      <circle cx="220" cy="156" r="8" fill="#6a3d2b"/><path d="M210 216c0-20 4-32 10-32s10 12 10 32z" fill="#e8c146"/>
+      <rect x="312" y="170" width="76" height="96" rx="12" fill="#ff6b4a"/>
+      <rect x="312" y="170" width="76" height="22" rx="10" fill="#ff8a6d"/>
+      <text x="350" y="232" font-family="Fraunces,serif" font-weight="700" font-size="13" fill="#2b1834" text-anchor="middle">1 TB</text>
+      <g transform="translate(300 128) rotate(-18)"><rect width="56" height="22" rx="6" fill="#fff"/><rect x="56" y="5" width="16" height="12" rx="2" fill="#c9cdd1"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="products">
+  <div class="wrap">
+    <h2>Backups and digital keepsakes</h2>
+    <p class="muted">Add anything to your digitizing order, or buy on its own. Example prices.</p>
+    <div class="prods" id="prods"></div>
+  </div>
+</section>
+
+<section class="band storm">
+  <div class="wrap">
+    <div>
+      <h2>The 3-copy rule for hurricane season</h2>
+      <p>Archivists recommend keeping at least three copies of anything you can't replace, in at least two different places.</p>
+      <ul>
+        <li><b>At home:</b> a Family Vault drive on the shelf</li>
+        <li><b>In your go-bag:</b> a thumb drive in a waterproof case</li>
+        <li><b>Off-site:</b> a cloud backup, or drives with family out of state</li>
+      </ul>
+      <button class="btn" type="button" id="bundle">Add the hurricane-ready set</button>
+    </div>
+    <svg viewBox="0 0 380 240" role="img" aria-label="Three copies: a drive at home, a thumb drive in a waterproof case, and a cloud">
+      <g transform="translate(20 70)"><path d="M0 60L50 20l50 40v70H0z" fill="#4a2b56"/><rect x="30" y="80" width="40" height="44" rx="6" fill="#ff6b4a"/><text x="50" y="160" font-family="Figtree,sans-serif" font-size="15" fill="#f1dde6" text-anchor="middle">at home</text></g>
+      <g transform="translate(140 100)"><rect width="100" height="64" rx="14" fill="#2ab3b1" opacity=".9"/><rect x="22" y="22" width="44" height="20" rx="5" fill="#fff"/><rect x="66" y="26" width="12" height="12" rx="2" fill="#c9cdd1"/><text x="50" y="100" font-family="Figtree,sans-serif" font-size="15" fill="#f1dde6" text-anchor="middle">in your go-bag</text></g>
+      <g transform="translate(262 80)"><path d="M24 70a24 24 0 0 1 3-48 33 33 0 0 1 63 9 21 21 0 0 1-3 39z" fill="#ffd8cc"/><text x="56" y="120" font-family="Figtree,sans-serif" font-size="15" fill="#f1dde6" text-anchor="middle">in the cloud</text></g>
+    </svg>
+  </div>
+</section>
+
+<section class="band contact" id="order">
+  <div class="wrap">
+    <div>
+      <h2>Your order request</h2>
+      <p>Pick what you'd like and send it over. We'll call to confirm, take payment over the phone and load your photos before delivery. Free delivery in Miami-Dade.</p>
+      <ul class="reach">
+        <li><b>Questions?</b><a href="tel:+13055550142">(305) 555-0142</a></li>
+        <li><b>Email</b><a href="mailto:hello@boxedlegacy.com">hello@boxedlegacy.com</a></li>
+      </ul>
+    </div>
+    <form data-order action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+      <input type="hidden" name="form" value="Shop order">
+      <fieldset class="full">
+        <legend>Items</legend>
+        <div class="checks" id="picks"></div>
+      </fieldset>
+      <div><label for="s-name">Your name</label><input id="s-name" name="name" autocomplete="name" required></div>
+      <div><label for="s-phone">Phone</label><input id="s-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="full"><label for="s-msg">Notes (family name for engraving, which photos to load)</label><textarea id="s-msg" name="notes" placeholder="Please put &quot;The Herrera Family&quot; on the drives and load the beach photos on the frame."></textarea></div>
+      <div class="ordertotal"><span>Estimated total</span><span id="s-total">$0</span></div>
+      <div class="full"><button class="btn" type="submit" style="width:100%">Send my order request</button></div>
+      <p class="thanks" role="status">Thank you! We'll call you shortly to confirm your order.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:36px">
+  <div class="wrap">
+    <a class="logo" href="index.html">Boxed Legacy</a>
+    <nav style="display:flex;flex-wrap:wrap;gap:18px"><a href="how-it-works.html">How pickup works</a><a href="pricing.html">Pricing</a><a href="gifts.html">Gifts</a><a href="shop.html">Shop</a><a href="index.html#contact">Book a pickup</a></nav>
+    <span>© <span id="yr">2026</span> Boxed Legacy · Miami, Florida</span>
+  </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const art={
+ drive:'<rect x="40" y="70" width="130" height="50" rx="12" fill="#fff" stroke="#2b1834" stroke-width="3"/><rect x="130" y="70" width="40" height="50" rx="10" fill="#ff6b4a"/><rect x="170" y="80" width="40" height="30" rx="3" fill="#c9cdd1"/><text x="86" y="101" font-family="Fraunces,serif" font-weight="700" font-size="15" fill="#2b1834" text-anchor="middle">Legacy</text>',
+ pack:'<g transform="translate(30 40)"><rect width="110" height="34" rx="9" fill="#fff" stroke="#2b1834" stroke-width="2"/><rect x="110" y="8" width="26" height="18" rx="2" fill="#c9cdd1"/></g><g transform="translate(50 82)"><rect width="110" height="34" rx="9" fill="#ff6b4a"/><rect x="110" y="8" width="26" height="18" rx="2" fill="#c9cdd1"/></g><g transform="translate(70 124)"><rect width="110" height="34" rx="9" fill="#2ab3b1"/><rect x="110" y="8" width="26" height="18" rx="2" fill="#c9cdd1"/></g>',
+ ssd:'<rect x="66" y="30" width="110" height="140" rx="18" fill="#2b1834"/><rect x="66" y="30" width="110" height="34" rx="16" fill="#3d2449"/><circle cx="121" cy="140" r="5" fill="#2ab3b1"/><text x="121" y="108" font-family="Fraunces,serif" font-weight="700" font-size="22" fill="#ff8a6d" text-anchor="middle">1 TB</text>',
+ frame:'<rect x="30" y="30" width="180" height="134" rx="10" fill="#1c1420"/><rect x="42" y="42" width="156" height="110" fill="#ff8a5c"/><rect x="42" y="110" width="156" height="42" fill="#2ab3b1"/><circle cx="160" cy="72" r="14" fill="#fff1c9"/><path d="M110 164l-10 24h40l-10-24z" fill="#3d2449"/>',
+ book:'<path d="M40 50h76v120H40z" fill="#ff6b4a"/><path d="M116 50h86v120h-86z" fill="#fff" stroke="#2b1834" stroke-width="2"/><rect x="128" y="64" width="62" height="46" fill="#e6b98e"/><path d="M128 120h62M128 132h44" stroke="#c9b9c2" stroke-width="3"/><path d="M116 50v120" stroke="#2b1834" stroke-width="3"/><text x="78" y="112" font-family="Fraunces,serif" font-weight="700" font-size="14" fill="#2b1834" text-anchor="middle">Familia</text>',
+ cloud:'<path d="M70 150a36 36 0 0 1 4-72 50 50 0 0 1 96 14 30 30 0 0 1-4 58z" fill="#2ab3b1"/><rect x="100" y="104" width="44" height="34" rx="5" fill="#fff"/><path d="M110 104v-10a12 12 0 0 1 24 0v10" stroke="#fff" stroke-width="6" fill="none"/>',
+ box:'<path d="M40 80h160v90H40z" fill="#e6d8c6"/><path d="M30 60h180v26H30z" fill="#f4ead9"/><rect x="92" y="106" width="56" height="28" rx="3" fill="#fff"/><text x="120" y="125" font-family="Figtree,sans-serif" font-size="11" font-weight="700" fill="#2b1834" text-anchor="middle">ACID-FREE</text>',
+ case:'<rect x="50" y="50" width="140" height="100" rx="22" fill="#2ab3b1" opacity=".55"/><rect x="50" y="50" width="140" height="100" rx="22" fill="none" stroke="#1a7f8e" stroke-width="4"/><rect x="82" y="86" width="60" height="26" rx="7" fill="#fff"/><rect x="142" y="92" width="16" height="14" rx="2" fill="#c9cdd1"/><path d="M60 64q20-10 40 0" stroke="#fff" stroke-width="4" fill="none"/>'
+};
+const prods=[
+ {id:'drive',name:'Legacy thumb drive',price:19,art:'drive',d:'64 GB drive printed with your family name, loaded with every photo from your order.'},
+ {id:'pack',name:'Family pack of 5 drives',price:79,art:'pack',d:'One for each child or grandchild. Everyone gets their own copy of the whole collection.'},
+ {id:'ssd',name:'Family Vault 1 TB drive',price:129,art:'ssd',d:'Rugged portable drive with room for decades of photos and home movies. Works with Mac and PC.'},
+ {id:'frame',name:'Digital photo frame, preloaded',price:149,art:'frame',d:'10-inch Wi-Fi frame that arrives already full of your photos. Family can send new ones from their phones.'},
+ {id:'book',name:'Family photo book',price:69,art:'book',d:'Hardcover, 20 pages of your favorite restored photos, with names and dates. A beautiful coffee-table keepsake.'},
+ {id:'cloud',name:'Private cloud backup, 1 year',price:49,art:'cloud',d:'A safe online copy of your whole collection with a private album link to share with family.'},
+ {id:'box',name:'Archival storage box',price:29,art:'box',d:'Acid-free box with sleeves to keep your original prints from yellowing in Miami humidity.'},
+ {id:'case',name:'Waterproof drive case',price:24,art:'case',d:'Floating, sealed case for the thumb drive in your hurricane go-bag.'}
+];
+$('prods').innerHTML=prods.map(p=>`<div class="prod"><div class="pic"><svg viewBox="0 0 240 200" aria-hidden="true">${art[p.art]}</svg></div><div class="body"><h3>${p.name}</h3><p>${p.d}</p><div class="cost"><b>$${p.price}</b><button class="btn" type="button" data-add="${p.id}">Add to order</button></div></div></div>`).join('');
+$('picks').innerHTML=prods.map(p=>`<label><input type="checkbox" id="pk-${p.id}" name="items" value="${p.name} ($${p.price})">${p.name}, $${p.price}</label>`).join('');
+const form=document.querySelector('form[data-order]');
+const total=()=>{const t=prods.reduce((s,p)=>s+($('pk-'+p.id).checked?p.price:0),0);$('s-total').textContent='$'+t;
+  document.querySelectorAll('[data-add]').forEach(b=>{const on=$('pk-'+b.dataset.add).checked;b.textContent=on?'Added ✓':'Add to order';b.classList.toggle('ghost',on)})};
+form.addEventListener('change',total);
+const smooth=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()=>{const c=$('pk-'+b.dataset.add);c.checked=!c.checked;total()}));
+$('bundle').addEventListener('click',()=>{for(const id of['ssd','case','cloud'])$('pk-'+id).checked=true;total();$('order').scrollIntoView({behavior:smooth()})});
+total();
+}
+</script>
+<script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
